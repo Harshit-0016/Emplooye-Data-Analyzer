@@ -53,7 +53,7 @@ The system operates through a series of well-defined components:
 ### ▶️ Run the Application
 
 1. **Clone the Repository**
-   git clone https://github.com/your-username/employee-data-analyzer.git
+   git clone https://github.com/Harshit-0016/Emplooye-Data-Analyzer.git
    cd employee-data-analyzer
 2. **Compile the Source file**
     javac src/*.java
